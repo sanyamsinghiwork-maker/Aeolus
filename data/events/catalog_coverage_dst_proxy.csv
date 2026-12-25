@@ -1,0 +1,2 @@
+event_type,coverage_start,coverage_end,coverage_complete,source
+Dst_storm_proxy,2020-01-01T00:00:00Z,2026-12-15T19:00:00Z,True,NASA OMNI2 hourly Dst

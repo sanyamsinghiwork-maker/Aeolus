@@ -1,0 +1,42 @@
+{
+  "source": "NASA OMNI2 hourly Dst",
+  "event_rule": "Dst <= -50 nT",
+  "merge_gap_hours": 12,
+  "start": "2020-01-01T00:00:00Z",
+  "end": "2026-12-31T23:00:00Z",
+  "total_hours": 61368,
+  "valid_dst_hours": 60980,
+  "missing_dst_hours": 388,
+  "storm_events": 153,
+  "coverage_segments": 1,
+  "input_files": [
+    {
+      "file": "omni2_2020.dat",
+      "sha256": "11c2de98f1fd1ebe0156ca36c439fd4063d28c95e3706ec8752e7f59eea41700"
+    },
+    {
+      "file": "omni2_2021.dat",
+      "sha256": "c7a68a97abddd6842f26225b6ac5761cdb2f375aca2b5f53b752f7158ed2f211"
+    },
+    {
+      "file": "omni2_2022.dat",
+      "sha256": "413ac4895d24cab0af4861710c437f12efab44f3cd6c814a614815fa0f2c8d88"
+    },
+    {
+      "file": "omni2_2023.dat",
+      "sha256": "df74e09c22b126841835c0add8c46933b93118c33a1978f7e977f9488cf7d743"
+    },
+    {
+      "file": "omni2_2024.dat",
+      "sha256": "41f3b5891ce3f1220719d5c1ea808f3014f28a1704557d3363eefb5ee7c249b1"
+    },
+    {
+      "file": "omni2_2025.dat",
+      "sha256": "0c1cbad73ad812883a4c1ab49fbe30dda842d65efb89f5c0ea9f3447f9f52a5b"
+    },
+    {
+      "file": "omni2_2026.dat",
+      "sha256": "30739530db2e47abd32cfd63418b88881c1301aa4e9d02f999df3974b568a221"
+    }
+  ]
+}

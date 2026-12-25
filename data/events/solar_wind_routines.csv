@@ -1,0 +1,7 @@
+routine_id,routine_name,speed_min_kms,speed_max_kms,density_min_cm3,density_max_cm3,bmag_min_nt,bmag_max_nt,period_days,duration_min_hours,duration_max_hours,omni_proxy_supported,reference_note,source_file
+slow_wind,Slow solar wind,300,450,5,15,,,,,,true,Hourly speed and density ranges from the supplied summary; composition signal unavailable,solar_wind_routines.pdf
+fast_wind,Fast solar wind,600,800,2,5,,,,48,168,true,Hourly speed and density ranges; multi-day steadiness is only approximated,solar_wind_routines.pdf
+cir_sir,CIR/SIR compression,,,15,40,10,25,27,,,true,Requires preceding slow flow then rising speed plus compression; database uses a screening proxy (density can reach 40+ cm^-3),solar_wind_routines.pdf
+hcs,HCS sector crossing,,,,,,,,,,false,Requires radial-field polarity/angle and ideally electron strahl; not confidently detectable from this OMNI input,solar_wind_routines.pdf
+alfvenic,Alfvenic fluctuations,,,,,,,,,,false,Needs vector fluctuation correlations and higher cadence than this hourly product,solar_wind_routines.pdf
+switchback,Magnetic switchback,,,,,,,,,,false,Needs high-cadence radial magnetic field/vector measurements; not confidently detectable from this OMNI input,solar_wind_routines.pdf

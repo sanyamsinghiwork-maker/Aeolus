@@ -1,0 +1,13 @@
+period,detector,valid_dst_hours,storm_hours,flagged_hours,hour_precision_pct,hour_recall_pct,hour_f1_pct,hour_balanced_accuracy_pct,dst_event_recall_48h_pct,dst_intense_event_recall_pct,interval_geoeffective_fraction_pct
+Held-out total,Statistical,25916,1495,1153,28.79,22.21,25.08,59.42,53.7,83.3,44.6
+Held-out total,Isolation Forest,25916,1495,1414,31.82,30.1,30.94,63.08,74.4,95.8,46.5
+Held-out total,Combined,25916,1495,1893,26.57,33.65,29.69,63.98,76.8,100.0,42.5
+2024,Statistical,8784,600,433,42.96,31.0,36.01,63.99,55.6,83.3,41.9
+2024,Isolation Forest,8784,600,504,42.26,35.5,38.59,65.97,74.1,91.7,45.7
+2024,Combined,8784,600,655,36.03,39.33,37.61,67.11,77.8,100.0,40.0
+2025,Statistical,8760,551,392,21.17,15.06,17.6,55.65,42.9,77.8,44.1
+2025,Isolation Forest,8760,551,526,27.38,26.13,26.74,60.74,68.6,100.0,51.2
+2025,Combined,8760,551,689,23.37,29.22,25.97,61.39,68.6,100.0,46.9
+2026,Statistical,8372,344,328,19.21,18.31,18.75,57.51,70.0,100.0,44.4
+2026,Isolation Forest,8372,344,384,24.22,27.03,25.55,61.71,85.0,100.0,40.0
+2026,Combined,8372,344,549,19.31,30.81,23.74,62.65,90.0,100.0,38.1
